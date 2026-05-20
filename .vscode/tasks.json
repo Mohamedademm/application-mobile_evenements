@@ -1,0 +1,45 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Kill Git",
+			"type": "shell",
+			"command": "taskkill /F /IM git.exe",
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Git Status",
+			"type": "shell",
+			"command": "git status",
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Git log",
+			"type": "shell",
+			"command": "git log --oneline",
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "check gitignore",
+			"type": "shell",
+			"command": "type .gitignore",
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Git Add",
+			"type": "shell",
+			"command": "git add .",
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		}
+	]
+}
